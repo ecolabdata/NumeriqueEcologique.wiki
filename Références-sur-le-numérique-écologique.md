@@ -1,0 +1,1 @@
+* [Livre Blanc Numérique et Environnement, Faire de la transition numérique un accélérateur de la transition écologique, Rapport Mars 2018, Iddri, Fing, GreenIT, WWF France](https://www.iddri.org/fr/publications-et-evenements/rapport/livre-blanc-numerique-et-environnement)
