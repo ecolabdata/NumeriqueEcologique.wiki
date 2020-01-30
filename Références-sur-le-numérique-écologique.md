@@ -15,8 +15,8 @@
 * [L'impact environnemental du numérique - France Stratégie](https://www.strategie.gouv.fr/chantiers/limpact-environnemental-numerique)
 
 ## Médias
-* [Electricité : Google, Apple, Facebook et Amazon se mettent-ils vraiment au vert ? LeMonde 23/9/2018](https://abonnes.lemonde.fr/economie/article/2018/09/22/electricite-google-apple-facebook-et-amazon-se-mettent-ils-vraiment-au-vert_5358625_3234.html?xtmc=google&xtcr=2)
 * [Et si l'écolo connecté était le plus grand des pollueurs ? Le téléphone sonne - France-Inter 23/10/2019](https://www.franceinter.fr/emissions/le-telephone-sonne/le-telephone-sonne-23-octobre-2019)
+* [Electricité : Google, Apple, Facebook et Amazon se mettent-ils vraiment au vert ? LeMonde 23/9/2018](https://abonnes.lemonde.fr/economie/article/2018/09/22/electricite-google-apple-facebook-et-amazon-se-mettent-ils-vraiment-au-vert_5358625_3234.html?xtmc=google&xtcr=2)
 
 ## Retex
 * [Eco-innovation au coeur de la philosophie d’OVH](https://www.ovh.com/fr/apropos/green-it.xml)
