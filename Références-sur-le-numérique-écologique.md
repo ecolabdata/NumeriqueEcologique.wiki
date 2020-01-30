@@ -1,1 +1,3 @@
 * [Livre Blanc Numérique et Environnement, Faire de la transition numérique un accélérateur de la transition écologique, Rapport Mars 2018, Iddri, Fing, GreenIT, WWF France](https://www.iddri.org/fr/publications-et-evenements/rapport/livre-blanc-numerique-et-environnement)
+* [Quelle est l’empreinte environnementale du numérique mondial ? - GreenIT (22/10/2019)](https://www.greenit.fr/2019/10/22/12982/)
+* [Réseaux du futur, L’empreinte carbone du numérique, ARCEP, juillet 2019](https://www.arcep.fr/uploads/tx_gspublication/reseaux-du-futur-empreinte-carbone-numerique-juillet2019.pdf)
