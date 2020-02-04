@@ -15,6 +15,9 @@
 * [L'impact environnemental du numérique - France Stratégie](https://www.strategie.gouv.fr/chantiers/limpact-environnemental-numerique)
 
 ## Médias
+* [Fin de vie des circuits imprimés : enfin une méthode de traitement non polluante ?, Techniques de l'ingénieur, 3/2/2020](https://www.techniques-ingenieur.fr/actualite/articles/fin-de-vie-des-circuits-imprimes-enfin-une-methode-de-traitement-non-polluante-75353/?utm_campaign=/72/WP/AY4MATE)
+* [Wupatec, une pépite française qui veut réduire de moitié la consommation de la 5G, Usine Nouvelle, 29/1/2020](https://www.usinenouvelle.com/editorial/wupatec-une-pepite-francaise-qui-veut-reduire-de-moitie-la-consommation-de-la-5g.N923929)
+* [Fin de vie des circuits imprimés : enfin une méthode de traitement non polluante ?, Techniques de l'ingénieur, 3/2/2020](https://www.techniques-ingenieur.fr/actualite/articles/fin-de-vie-des-circuits-imprimes-enfin-une-methode-de-traitement-non-polluante-75353/?utm_campaign=/72/WP/AY4MATE)
 * [Et si l'écolo connecté était le plus grand des pollueurs ? Le téléphone sonne - France-Inter 23/10/2019](https://www.franceinter.fr/emissions/le-telephone-sonne/le-telephone-sonne-23-octobre-2019)
 * [Electricité : Google, Apple, Facebook et Amazon se mettent-ils vraiment au vert ? LeMonde 23/9/2018](https://abonnes.lemonde.fr/economie/article/2018/09/22/electricite-google-apple-facebook-et-amazon-se-mettent-ils-vraiment-au-vert_5358625_3234.html?xtmc=google&xtcr=2)
 
