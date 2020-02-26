@@ -1,4 +1,5 @@
 ## Rapports, livres blancs, guides, ...
+* [Article semblant contester avec les données AIE les ordres de grandeurs mis en avant dans les travaux du Shift project](https://www.carbonbrief.org/factcheck-what-is-the-carbon-footprint-of-streaming-video-on-netflix?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+carbonbrief+%28The+Carbon+Brief%29)
 * [Le Shift Project](https://theshiftproject.org/)
   * [Publication du rapport intermédiaire « Déployer la sobriété numérique » (16/1/2020)](https://theshiftproject.org/article/rapport-intermediaire-deployer-sobriete-numerique/)
   * [Pour une sobriété numérique, Rapport du think tank The Shift Project, oct. 2018](https://theshiftproject.org/article/pour-une-sobriete-numerique-rapport-shift/)
